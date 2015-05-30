@@ -1,5 +1,7 @@
 Welcome to the restapi wiki!  This API is designed for external use to query ArcGIS REST Services.  Many portions of this code are implicit by design, as object properties are at the at the mercy of changes to the REST API made by Esri.
 
+Full documentation can be found [here](http://gis.bolton-menk.com/restapi-documentation/restapi-module.html).
+
 Sample Usage:
 
     `# restapi_samples`
